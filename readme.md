@@ -38,8 +38,8 @@ This is the **Host Application** of the assignment, built with **React, Redux, R
 
 ### 1\. Clone the repository & switch to the host-app branch
 
-* git clone https://github.com/your-org/host-app.git
-* cd host-app
+* git clone https://github.com/Anushika-Ajith/host-container-app.git
+* cd host-test-b
 * git checkout host-app
 
 ### 2\. Install dependencies
