@@ -1,0 +1,16 @@
+{
+  "siteName":"StayEase",
+  "home":"Home",
+  "welcomeMessage": "Welcome to your stay",
+  "heroTitle": "Your Comfort, Our Priority",
+  "heroSubtitle": "Discover comfort, luxury, and unforgettable experiences with every stay.",
+  "ctaBookNow": "Book Now",
+  "ctaExploreRooms": "Explore Rooms",
+  "sectionRoomsTitle": "Choose Your Perfect Room",
+  "sectionAmenitiesTitle": "Amenities That Delight",
+  "sectionTestimonialsTitle": "What Our Guests Say",
+  "loginBtnText":"Login",
+  "logoutBtnText":"Logout",
+  "text":"Ready to make your booking?",
+  "bookNowBtn":"Book Now"
+}
