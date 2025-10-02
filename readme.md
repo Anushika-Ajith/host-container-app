@@ -1,7 +1,7 @@
-📌 Host Application – Assignment Platform
+📌 Host Application
 =========================================
 
-This is the **Host Application** of the Assignment platform, built with **React, Redux, React Router, and Webpack Module Federation**. The Host acts as the **shell** that loads and integrates multiple microfrontends (remotes) dynamically at runtime, managing global state, routing, and shared UI.
+This is the **Host Application** of the assignment, built with **React, Redux, React Router, and Webpack Module Federation**. The Host acts as the **shell** that loads and integrates multiple microfrontends (remotes) dynamically at runtime, managing global state, routing, and shared UI.
 
 🚀 Features
 -----------
@@ -36,9 +36,11 @@ This is the **Host Application** of the Assignment platform, built with **React,
 ⚙️ Setup & Installation
 -----------------------
 
-### 1\. Clone the repository
+### 1\. Clone the repository & switch to the host-app branch
 
-`   git clone https://github.com/your-org/host-app.git  cd host-app   `
+* git clone https://github.com/your-org/host-app.git
+* cd host-app
+* git checkout host-app
 
 ### 2\. Install dependencies
 
